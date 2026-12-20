@@ -1,45 +1,34 @@
 <div align="center">
 
-<img src="assets/hero.svg?v=4" alt="Angelix Vásquez R. — Desarrollador Full-Stack · Web · Móvil · Escritorio. Siete proyectos reales en producción para clientes en legal-tech, fintech, agro y construcción." width="100%">
+<img src="assets/hero.svg?v=5" alt="Angelix Vásquez R., desarrollador full-stack: web, móvil y escritorio. Siete proyectos en producción para clientes de legal-tech, fintech, agro y construcción." width="100%">
 
 </div>
 
 <br>
 
-Construyo software de producto en tres frentes — **web** (React / Next.js), **móvil** (Android · Kotlin · Jetpack Compose) y **escritorio** (Tauri · Rust) — y lo llevo hasta producción. Mi trabajo vive en manos de clientes reales en **legal-tech**, **fintech**, **agro** y **construcción**, no en demos: gestión patrimonial, expedientes jurídicos, compras de obra, plataformas B2B y gestión avícola que se usan todos los días.
+Hago aplicaciones web, móviles y de escritorio, y las llevo hasta producción. Las que hoy usan mis clientes cubren gestión patrimonial, expedientes jurídicos, compras de obra, un sitio B2B, reclutamiento de conductores y control avícola.
 
-```console
-angelix@dev ~/perfil $ whoami
-Angelix Vásquez R. — Full-Stack · Web · Móvil · Escritorio
-
-angelix@dev ~/perfil $ cat foco.txt
-Producto local-first y privado por diseño · del modelo de datos al release.
-
-angelix@dev ~/perfil $ ls proyectos/ --en-produccion
-VAULT  AviControl  Facturas  JK-APEX  AlexYah  Sistema-Legal  Expedientes
-```
-
-<br>
-
-<img src="assets/rule.svg" alt="" width="100%">
+En web uso React, Next.js, TypeScript, Prisma y PostgreSQL; en Android, Kotlin, Jetpack Compose y Room; y en escritorio, Tauri 2 con Rust y SQLite. Cuando el proyecto lo permite, prefiero que sea local-first: los datos se quedan en el dispositivo y la app funciona sin internet.
 
 ## Proyectos
+
+Cuando el código es del cliente, enlazo a una vitrina pública con capturas y la arquitectura.
 
 <table width="100%">
 <tr>
 <td valign="top">
 
-<a href="https://github.com/AngelixVrobles/Finanzas-showcase"><img src="https://raw.githubusercontent.com/AngelixVrobles/Finanzas-showcase/main/screenshots/dashboard.png" alt="VAULT — panel patrimonial con portafolio, renta fija, flujo de intereses y alertas" width="100%"></a>
+<a href="https://github.com/AngelixVrobles/Finanzas-showcase"><img src="https://raw.githubusercontent.com/AngelixVrobles/Finanzas-showcase/main/screenshots/dashboard.png" alt="Panel de VAULT con portafolio, renta fija, flujo de intereses y alertas" width="100%"></a>
 
-### VAULT — Financial Command Center
+### VAULT
 
-Aplicación de **escritorio** para gestión patrimonial integral: inversiones (EE.UU. y RD), certificados, bonos, inmuebles, fincas/agrícola y flujo de caja en un solo lugar.
+Aplicación de escritorio para macOS que reúne el patrimonio completo de un cliente: inversiones en EE.UU. y RD, certificados, bonos, inmuebles, fincas y flujo de caja.
 
-**Por qué importa** — Todo local y cifrado: base de datos con SQLCipher, adjuntos con AES-256-GCM y la clave maestra en el Llavero de macOS. Sin nube ni terceros: el patrimonio del cliente nunca sale de su máquina.
+Nada se guarda en un servidor. La base de datos va cifrada con SQLCipher, los adjuntos con AES-256-GCM, y la clave maestra vive en el Llavero de macOS.
 
-<kbd>Tauri 2</kbd> <kbd>React 19</kbd> <kbd>Rust</kbd> <kbd>TypeScript</kbd> <kbd>SQLCipher</kbd> <kbd>Tailwind v4</kbd>
+Tauri 2, React 19, Rust, TypeScript, SQLCipher y Tailwind v4.
 
-Código privado (cliente) · **[Vitrina pública&nbsp;→](https://github.com/AngelixVrobles/Finanzas-showcase)**
+[Ver la vitrina](https://github.com/AngelixVrobles/Finanzas-showcase)
 
 </td>
 </tr>
@@ -49,107 +38,83 @@ Código privado (cliente) · **[Vitrina pública&nbsp;→](https://github.com/An
 <tr>
 <td width="50%" valign="top">
 
-### AviControl&nbsp;&nbsp;<img src="https://img.shields.io/badge/EN_VIVO-1f8f5f?style=flat-square&labelColor=0d1b2a&logoColor=white" alt="App en vivo">
+### AviControl
 
-PWA **local-first** para engordadores de pollo **Cobb 500**: registro diario, muestreo de peso, conversión alimenticia, precio mínimo de venta y el mejor día para vender, con la cuenta de cada socio.
+PWA para engordadores de pollo Cobb 500: registro diario, muestreo de peso, conversión alimenticia, precio mínimo de venta y el mejor día para vender, con la cuenta de cada socio. Se instala en el teléfono y funciona sin internet, con los datos guardados en el propio dispositivo.
 
-**Por qué importa** — Código público y app instalable que funciona 100 % sin internet: los datos viven en el teléfono del productor.
+React, TypeScript, Dexie y Tailwind.
 
-<kbd>React</kbd> <kbd>TypeScript</kbd> <kbd>Dexie</kbd> <kbd>PWA</kbd> <kbd>Tailwind</kbd>
-
-**[Probar en vivo → avi-control.vercel.app](https://avi-control.vercel.app)** &nbsp;·&nbsp; [Código&nbsp;→](https://github.com/AngelixVrobles/AviControl)
+[Abrir la app](https://avi-control.vercel.app) o [ver el código](https://github.com/AngelixVrobles/AviControl).
 
 </td>
 <td width="50%" valign="top">
 
-### Facturas de Proyectos&nbsp;&nbsp;<img src="https://img.shields.io/badge/EN_VIVO-1f8f5f?style=flat-square&labelColor=0d1b2a&logoColor=white" alt="App en vivo">
+### Facturas de Proyectos
 
-PWA **local-first** para las compras de una constructora: órdenes de compra, facturas por obra, conduces y pagos con su PDF y su Excel. Lee el QR de la factura electrónica de la DGII.
+PWA que saca del papel y del WhatsApp las compras de una constructora: órdenes de compra, facturas por obra, conduces y pagos, cada uno con su PDF y su Excel. Lee el QR de la factura electrónica de la DGII, cruza orden, conduce y factura antes de pagar, y funciona sin internet.
 
-**Por qué importa** — Saca del papel y del WhatsApp toda la cadena de compras de una obra, cruza orden, conduce y factura antes de pagar, y funciona sin internet.
+JavaScript, IndexedDB, Supabase, Claude API y Playwright.
 
-<kbd>JavaScript</kbd> <kbd>IndexedDB</kbd> <kbd>Supabase</kbd> <kbd>Claude API</kbd> <kbd>Playwright</kbd>
-
-**[Probar en vivo → angelixvrobles.github.io/Facturas](https://angelixvrobles.github.io/Facturas/)** &nbsp;·&nbsp; [Código&nbsp;→](https://github.com/AngelixVrobles/Facturas)
+[Abrir la app](https://angelixvrobles.github.io/Facturas/) o [ver el código](https://github.com/AngelixVrobles/Facturas).
 
 </td>
 </tr>
+</table>
+
+<table width="100%">
 <tr>
 <td width="50%" valign="top">
 
-### JK APEX Supply Group&nbsp;&nbsp;<img src="https://img.shields.io/badge/EN_VIVO-1f8f5f?style=flat-square&labelColor=0d1b2a&logoColor=white" alt="Sitio en vivo">
+### JK APEX Supply Group
 
-Sitio corporativo B2B para un proveedor gov/comercial de suministros. HTML/CSS/JS artesanal, con design tokens, accesibilidad, SEO y dominio propio.
+Sitio corporativo B2B para un proveedor de suministros al gobierno y al comercio, con design tokens, accesibilidad, SEO y dominio propio. El código es público, así que es la forma más directa de ver cómo trabajo de principio a fin.
 
-**Por qué importa** — Código público y sitio navegable en dominio propio: la prueba más directa de cómo trabajo, de extremo a extremo.
+HTML, CSS y JavaScript escritos a mano, sin frameworks.
 
-<kbd>HTML</kbd> <kbd>CSS</kbd> <kbd>JavaScript</kbd> <kbd>Design tokens</kbd> <kbd>SEO</kbd>
-
-**[Ver en vivo → apexsupplygroupcom.com](https://apexsupplygroupcom.com)** &nbsp;·&nbsp; [Código&nbsp;→](https://github.com/AngelixVrobles/JKAPEX)
+[Visitar el sitio](https://apexsupplygroupcom.com) o [ver el código](https://github.com/AngelixVrobles/JKAPEX).
 
 </td>
 <td width="50%" valign="top">
 
-### AlexYah Transportation&nbsp;&nbsp;<img src="https://img.shields.io/badge/EN_VIVO-1f8f5f?style=flat-square&labelColor=0d1b2a&logoColor=white" alt="Sitio en vivo">
+### AlexYah Transportation
 
-Plataforma de reclutamiento de conductores para transporte escolar en EE.UU.: sitio corporativo, embudo con carga de documentos, ATS por etapas y alertas de cumplimiento.
+Plataforma de reclutamiento de conductores para transporte escolar en EE.UU.: sitio corporativo, postulación con carga de documentos, ATS por etapas y alertas de cumplimiento. Cubre todo el proceso, de la postulación a la contratación, y mantiene bajo control los 15 documentos de cada conductor.
 
-**Por qué importa** — Resuelve un flujo de negocio completo, de la postulación a la contratación, con los 15 documentos de cada conductor bajo control.
+Node.js, Express y JWT.
 
-<kbd>Node.js</kbd> <kbd>Express</kbd> <kbd>JWT</kbd>
-
-**[Ver en vivo → alexyah.com](https://www.alexyah.com)** &nbsp;·&nbsp; [Showcase&nbsp;→](https://github.com/AngelixVrobles/AlexYah-showcase)
+[Visitar el sitio](https://www.alexyah.com) o [ver la vitrina](https://github.com/AngelixVrobles/AlexYah-showcase).
 
 </td>
 </tr>
+</table>
+
+<table width="100%">
 <tr>
 <td width="50%" valign="top">
 
 ### Sistema Legal
 
-Plataforma para bufetes: biblioteca jurídica + gestión de expedientes en una sola herramienta.
+Plataforma para bufetes que une la biblioteca jurídica y la gestión de expedientes en una sola herramienta, para que el despacho deje de buscar y archivar a mano.
 
-**Por qué importa** — Centraliza el conocimiento y los casos de un despacho, reduciendo el trabajo manual de búsqueda y archivo.
+Next.js, Prisma y PostgreSQL.
 
-<kbd>Next.js</kbd> <kbd>Prisma</kbd> <kbd>PostgreSQL</kbd>
-
-[Showcase&nbsp;→](https://github.com/AngelixVrobles/Sistema-Legal-showcase)
+[Ver la vitrina](https://github.com/AngelixVrobles/Sistema-Legal-showcase)
 
 </td>
 <td width="50%" valign="top">
 
 ### Expedientes Legales
 
-Gestión de expedientes **white-label** para múltiples clientes desde una misma base.
+Gestión de expedientes white-label: una sola base de código atiende a varios despachos, cada uno con su marca y sus datos aislados, y se despliega con Docker.
 
-**Por qué importa** — Una arquitectura, varios despachos: cada cliente con su marca y sus datos aislados, desplegable con Docker.
+Next.js, Prisma y Docker.
 
-<kbd>Next.js</kbd> <kbd>Prisma</kbd> <kbd>Docker</kbd>
-
-[Showcase&nbsp;→](https://github.com/AngelixVrobles/Expedientes-showcase)
+[Ver la vitrina](https://github.com/AngelixVrobles/Expedientes-showcase)
 
 </td>
 </tr>
 </table>
 
-<sub>También: <b>RegJugadores</b>, app Android nativa con Kotlin, Jetpack Compose y Room · <a href="https://github.com/AngelixVrobles/RegJugadores">Código →</a></sub>
+También hice [RegJugadores](https://github.com/AngelixVrobles/RegJugadores), una app Android nativa con Kotlin, Jetpack Compose y Room.
 
-<br>
-
-<img src="assets/rule.svg" alt="" width="100%">
-
-## Stack
-
-<div align="center">
-
-<img src="assets/stack.svg?v=2" alt="Stack por frente. Web: React, Next.js, TypeScript, Prisma, PostgreSQL, Tailwind. Móvil: Kotlin, Jetpack Compose, Room. Escritorio: Tauri 2, Rust, SQLite, local-first." width="100%">
-
-</div>
-
-<br>
-
-## Contacto
-
-**[github.com/AngelixVrobles](https://github.com/AngelixVrobles)**
-
-<sub>Disponible para proyectos en web, móvil y escritorio — con foco en producto que llega a producción.</sub>
+Disponible para proyectos nuevos de web, móvil y escritorio.
