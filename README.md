@@ -44,8 +44,6 @@ PWA para engordadores de pollo Cobb 500: registro diario, muestreo de peso, conv
 
 React, TypeScript, Dexie y Tailwind.
 
-[Abrir la app](https://avi-control.vercel.app) o [ver el código](https://github.com/AngelixVrobles/AviControl).
-
 </td>
 <td width="50%" valign="top">
 
@@ -54,8 +52,6 @@ React, TypeScript, Dexie y Tailwind.
 PWA que saca del papel y del WhatsApp las compras de una constructora: órdenes de compra, facturas por obra, conduces y pagos, cada uno con su PDF y su Excel. Lee el QR de la factura electrónica de la DGII, cruza orden, conduce y factura antes de pagar, y funciona sin internet.
 
 JavaScript, IndexedDB, Supabase, Claude API y Playwright.
-
-[Abrir la app](https://angelixvrobles.github.io/Facturas/) o [ver el código](https://github.com/AngelixVrobles/Facturas).
 
 </td>
 </tr>
